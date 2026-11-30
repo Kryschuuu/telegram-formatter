@@ -2,4 +2,4 @@
 -r requirements.txt
 pytest==9.1.1
 # Nur für tests/test_deployment.py (parst docker-compose.standalone.yml im Vertragstest).
-pyyaml==6.0.3
+pyyaml==6.0.4
